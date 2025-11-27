@@ -1,0 +1,90 @@
+/* .nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 40px;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #222;
+  letter-spacing: -0.5px;
+}
+
+.cart-btn {
+  position: relative;
+  text-decoration: none;
+  color: #222;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  background: #ff4444;
+  color: white;
+  padding: 3px 7px;
+  border-radius: 50%;
+  font-size: 12px;
+} */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 50px;
+  backdrop-filter: blur(18px);
+  background: rgba(255, 255, 255, 0.75);
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+  transition: 0.2s;
+}
+
+.logo:hover {
+  opacity: 0.6;
+}
+
+.cart-btn {
+  font-size: 17px;
+  font-weight: 600;
+  color: #222;
+  text-decoration: none;
+  position: relative;
+  padding: 8px 14px;
+  border-radius: 10px;
+  transition: 0.25s ease;
+}
+
+.cart-btn:hover {
+  background: rgba(0,0,0,0.08);
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #ff4141;
+  padding: 4px 8px;
+  border-radius: 50%;
+  font-size: 12px;
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 0 6px rgba(255, 65, 65, 0.6);
+}

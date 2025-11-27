@@ -1,0 +1,16 @@
+.search-box input {
+  width: 100%;
+  padding: 14px 20px;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+  background: #fafafa;
+  transition: .25s;
+}
+
+.search-box input:focus {
+  border-color: #222;
+  background: white;
+  box-shadow: 0 0 0 6px rgba(0,0,0,0.05);
+  outline: none;
+}
